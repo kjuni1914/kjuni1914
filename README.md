@@ -16,3 +16,10 @@ Here are some ideas to get you started:
 -->
 
 [![Tokscale Stats](https://tokscale.ai/api/embed/kjuni1914/svg)](https://tokscale.ai/u/kjuni1914)
+
+
+[![Tokscale Stats](https://tokscale.ai/api/embed/kjuni1914/svg?template=terminal&theme=dark)](https://tokscale.ai/u/kjuni1914)
+
+
+
+![Tokscale Tokens](https://tokscale.ai/api/badge/kjuni1914/svg)
