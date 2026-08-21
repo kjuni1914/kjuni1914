@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![Tokscale Stats](https://tokscale.ai/api/embed/<kjuni1914>/svg)](https://tokscale.ai/u/<kjuni1914>)
+[![Tokscale Stats](https://tokscale.ai/api/embed/kjuni1914/svg)](https://tokscale.ai/u/kjuni1914)
